@@ -553,26 +553,40 @@ video {
   font-size: 0.83rem;
 }
 
+.awards-list {
+  padding: 0;
+  list-style: none;
+}
+
+.award,
 .experience {
   display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr) minmax(0, 1.25fr);
   gap: 0.35rem clamp(1rem, 3vw, 2.6rem);
   padding-block: 1.1rem;
   border-top: 1px solid var(--line);
 }
 
+.award {
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+}
+
+.experience {
+  grid-template-columns: 6.5rem minmax(0, 1fr) minmax(0, 1.25fr);
+}
+
+.award:last-child,
 .experience:last-child {
   border-bottom: 1px solid var(--line);
 }
 
-.experience .date-range {
+.date-range {
   color: var(--accent);
   font-size: 0.85rem;
   font-variant-numeric: tabular-nums;
   font-weight: 680;
 }
 
-.experience .organization {
+.organization {
   margin-top: 0.3rem;
   font-size: 0.85rem;
   line-height: 1.45;
@@ -653,7 +667,7 @@ video {
     grid-column: 1 / -1;
     grid-row: 2;
     justify-content: flex-start;
-    column-gap: clamp(0.8rem, 5vw, 1.65rem);
+    column-gap: clamp(0.4rem, 2vw, 1.65rem);
   }
 
   .github-link {
@@ -687,6 +701,7 @@ video {
     gap: 2.2rem;
   }
 
+  .award,
   .experience {
     grid-template-columns: 5.5rem minmax(0, 1fr);
   }
@@ -698,6 +713,7 @@ video {
 
 @media (max-width: 31rem) {
   .project-list,
+  .award,
   .experience {
     grid-template-columns: minmax(0, 1fr);
   }
