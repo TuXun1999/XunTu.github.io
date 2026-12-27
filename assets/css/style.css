@@ -513,6 +513,10 @@ video {
   background: var(--surface);
 }
 
+.current-project-wide {
+  grid-column: 1 / -1;
+}
+
 .current-project h3 {
   margin-block: 0.4rem 0.55rem;
   font-size: clamp(1.25rem, 2.5vw, 1.58rem);
